@@ -18,7 +18,7 @@ function CountdownCard() {
         className="text-[#6b3a4d] text-2xl md:text-3xl font-black tracking-wide"
         style={{ fontFamily: 'Nunito, sans-serif' }}
       >
-        Year 2 Loading...
+        Year 1 Loading...
       </p>
       <p className="text-[#e91e8c] font-bold text-sm tracking-widest uppercase" style={{ fontFamily: 'Nunito, sans-serif' }}>
         Forever to go 💖
@@ -70,7 +70,7 @@ export default function Future() {
           className="text-[#c2548a] text-lg font-semibold max-w-lg mx-auto leading-relaxed mb-4"
           style={{ fontFamily: 'Nunito, sans-serif' }}
         >
-          One year down, and a lifetime left to explore together. Every day with you is my new favorite day. 💕
+          11 months down, and a lifetime left to explore together. Every day with you is my new favorite day. 💕
         </motion.p>
 
         <CountdownCard />
