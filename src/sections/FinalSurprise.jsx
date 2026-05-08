@@ -106,7 +106,7 @@ export default function FinalSurprise() {
                   className="text-xl md:text-2xl text-[#6b3a4d] font-bold leading-relaxed mb-8 relative z-10"
                   style={{ fontFamily: 'Nunito, sans-serif' }}
                 >
-                  Nuvvu naa life lo chala precious ra... nuvvu naa heart lo permanent ga untaav, undipovaa alane pleaachee bangaalam 💖 Happy 1 Year Anniversary to my everything! 💕
+                  Nuvvu naa life lo chala precious ra... nuvvu naa heart lo permanent ga untaav, undipovaa alane pleaachee bangaalam 💖 Happy 11 Months Anniversary to my everything! 💕
                 </p>
 
                 <motion.button
@@ -131,7 +131,7 @@ export default function FinalSurprise() {
         className="absolute bottom-8 left-0 right-0 text-center"
       >
         <p className="text-white font-bold text-xs tracking-widest uppercase" style={{ fontFamily: 'Nunito, sans-serif' }}>
-          Made with 💖 for our 1 Year Anniversary
+          Made with 💖 for our 11 Months Anniversary
         </p>
       </motion.div>
     </section>

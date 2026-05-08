@@ -13,7 +13,7 @@ export default function LoadingScreen({ onComplete }) {
     return () => [t1, t2, t3, t4].forEach(clearTimeout);
   }, [onComplete]);
 
-  const messages = ['1 Year of Us 💖', 'Happy Anniversary!'];
+  const messages = ['11 Months of Us 💖', 'Happy Anniversary!'];
 
   return (
     <AnimatePresence>
@@ -77,7 +77,7 @@ export default function LoadingScreen({ onComplete }) {
               className="mt-3 text-sm tracking-widest text-[#c2548a]"
               style={{ fontFamily: 'Nunito, sans-serif' }}
             >
-              365 days of love 🩷
+              11 months of love 🩷
             </motion.p>
           </div>
 
